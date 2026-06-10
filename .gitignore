@@ -1,0 +1,31 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.venv/
+*.egg-info/
+
+# 敏感配置
+.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 输出目录
+output/
+
+# 快照
+.snapshots/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.log
+logs/

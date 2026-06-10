@@ -1,0 +1,5 @@
+﻿project_type: cli_tool
+framework: argparse
+files: []
+# CLI tools: all files are LLM-generated except requirements.txt and README.md
+# which are handled by built-in template generators.

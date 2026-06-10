@@ -1,0 +1,33 @@
+﻿[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "se-agent"
+version = "3.0.0"
+description = "基于大语言模型的软件工程智能体 — 组合B（实现+测试）"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+    "httpx>=0.25.0",
+    "pyyaml>=6.0",
+    "pytest>=7.0",
+    "pytest-json-report>=1.5",
+    "loguru>=0.7",
+    "rich>=13.0",
+    "jinja2>=3.0",
+    "fastapi>=0.104",
+    "uvicorn>=0.24",
+]
+
+[project.scripts]
+se-agent = "src.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest-cov",
+    "black",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]

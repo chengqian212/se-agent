@@ -1,0 +1,33 @@
+﻿# FastAPI Web API Template
+project_type: web_api
+framework: fastapi
+files:
+  - path: requirements.txt
+    method: template
+    template: requirements.txt.j2
+    description: "项目依赖"
+    dependencies: []
+  - path: src/__init__.py
+    method: template
+    template: __init__.py.j2
+    description: "包初始化"
+    dependencies: []
+  - path: src/database.py
+    method: template
+    template: database.py.j2
+    description: "数据库连接"
+    dependencies: []
+  - path: src/models.py
+    method: spec_to_code
+    description: "数据模型(SQLAlchemy)"
+    dependencies: ["src/database.py"]
+  - path: src/auth.py
+    method: template
+    template: auth.py.j2
+    description: "认证工具(JWT)"
+    dependencies: []
+  - path: src/main.py
+    method: template
+    template: main.py.j2
+    description: "FastAPI入口"
+    dependencies: ["src/database.py", "src/models.py"]

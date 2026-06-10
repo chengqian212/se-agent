@@ -1,0 +1,23 @@
+﻿# SE-Agent 默认配置
+# 可通过环境变量覆盖，优先级: 环境变量 > 配置文件 > 默认值
+
+llm:
+  provider: deepseek
+  model: deepseek-chat
+  temperature: 0.3
+  max_tokens: 8192
+  timeout: 60
+
+pipeline:
+  max_fix_rounds: 3
+  total_timeout: 300
+  test_timeout: 60
+
+output:
+  base_dir: ./output
+  keep_sandbox: false
+  auto_cleanup: true
+
+logging:
+  level: INFO
+  file: logs/se-agent.log

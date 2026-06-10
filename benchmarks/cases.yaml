@@ -1,0 +1,32 @@
+﻿cases:
+  - id: B1
+    name: "BMI计算器"
+    difficulty: easy
+    input: "写一个BMI计算器CLI工具，输入身高(cm)和体重(kg)，输出BMI值和分类(偏瘦/正常/偏胖/肥胖)"
+    expected_files:
+      - "src/main.py"
+      - "src/bmi_calculator.py"
+
+  - id: B2
+    name: "安全除法"
+    difficulty: easy
+    input: "写一个安全除法函数safe_divide(a, b)，处理除数为零、非数字输入等异常，返回结果或抛出明确异常"
+    expected_files:
+      - "src/safe_divide.py"
+
+  - id: B3
+    name: "TODO API"
+    difficulty: medium
+    input: "写一个TODO列表API，支持创建、查看、更新、删除任务。任务有标题、描述、优先级(高/中/低)、截止日期"
+    min_test_count: 10
+
+  - id: B4
+    name: "博客API"
+    difficulty: medium
+    input: "博客系统后端API。功能: 1.用户注册登录 2.JWT认证 3.发布文章 4.查看文章列表 5.编辑删除自己的文章"
+    min_test_count: 15
+
+  - id: B5
+    name: "错误恢复"
+    difficulty: hard
+    input: "文件处理工具: 读JSON配置文件，不存在则创建默认配置，格式错误则提示+恢复默认，权限不足则明确错误信息，支持多层级嵌套配置"
